@@ -1,0 +1,614 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|c:\\users\\user\\downloads\\projects\\c# project\\bank (2)\\bank\\bank\\bank\\dbconn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\dbconn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\applyforjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\applyforjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\applyloan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\applyloan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customerloans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customerloans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customerreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customerreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customertransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customertransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\employeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\employeedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\installementpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\installementpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\jobapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\jobapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\loanoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\loanoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\loans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\loans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\newcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\newcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\selectfollowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\selectfollowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\transactionoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\transactionoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\viewaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\viewaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\viewapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\viewapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\viewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\viewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\viewcustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\viewcustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\welcomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\welcomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\viewapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\viewapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GIGABYTE\\Desktop\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\applyforjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\applyforjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customertransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customertransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\customerloans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\customerloans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\loanoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\loanoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\applyloan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\applyloan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\bank\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F35A51-1D3D-4E0D-BAA2-037F3ABF56DD}|BANK\\BANK.csproj|solutionrelative:bank\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBConn.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\DBConn.cs",
+              "RelativeDocumentMoniker": "BANK\\DBConn.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\DBConn.cs",
+              "RelativeToolTip": "BANK\\DBConn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T16:31:43.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "BANK\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "BANK\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:06:35.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerDashboard.cs [Design]",
+              "RelativeToolTip": "BANK\\CustomerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:51:37.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerCard.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerCard.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerCard.cs [Design]",
+              "RelativeToolTip": "BANK\\CustomerCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T02:32:01.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplyLoan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyLoan.cs",
+              "RelativeDocumentMoniker": "BANK\\ApplyLoan.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyLoan.cs [Design]",
+              "RelativeToolTip": "BANK\\ApplyLoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T01:00:04.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Accounts.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Accounts.cs",
+              "RelativeDocumentMoniker": "BANK\\Accounts.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Accounts.cs [Design]",
+              "RelativeToolTip": "BANK\\Accounts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T00:53:24.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerLoans.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerLoans.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerLoans.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerLoans.cs [Design]",
+              "RelativeToolTip": "BANK\\CustomerLoans.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T02:41:23.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplyForJob.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyForJob.cs",
+              "RelativeDocumentMoniker": "BANK\\ApplyForJob.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyForJob.cs [Design]",
+              "RelativeToolTip": "BANK\\ApplyForJob.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:59:20.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerProfile.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerProfile.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerProfile.cs [Design]",
+              "RelativeToolTip": "BANK\\CustomerProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:05:26.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerReg.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerReg.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerReg.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerReg.cs [Design]",
+              "RelativeToolTip": "BANK\\CustomerReg.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:05:16.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Customers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Customers.cs",
+              "RelativeDocumentMoniker": "BANK\\Customers.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Customers.cs [Design]",
+              "RelativeToolTip": "BANK\\Customers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:05:07.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\EmployeeDashboard.cs",
+              "RelativeDocumentMoniker": "BANK\\EmployeeDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\EmployeeDashboard.cs [Design]",
+              "RelativeToolTip": "BANK\\EmployeeDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:04:50.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeProfile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\EmployeeProfile.cs",
+              "RelativeDocumentMoniker": "BANK\\EmployeeProfile.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\EmployeeProfile.cs [Design]",
+              "RelativeToolTip": "BANK\\EmployeeProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:04:38.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employees.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Employees.cs",
+              "RelativeDocumentMoniker": "BANK\\Employees.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Employees.cs [Design]",
+              "RelativeToolTip": "BANK\\Employees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:04:31.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Home.cs",
+              "RelativeDocumentMoniker": "BANK\\Home.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Home.cs [Design]",
+              "RelativeToolTip": "BANK\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:04:24.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InstallementPay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\InstallementPay.cs",
+              "RelativeDocumentMoniker": "BANK\\InstallementPay.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\InstallementPay.cs [Design]",
+              "RelativeToolTip": "BANK\\InstallementPay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:04:07.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerTransactions.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerTransactions.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerTransactions.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerTransactions.cs [Design]",
+              "RelativeToolTip": "BANK\\CustomerTransactions.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:52:08.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JobApplications.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\JobApplications.cs",
+              "RelativeDocumentMoniker": "BANK\\JobApplications.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\JobApplications.cs [Design]",
+              "RelativeToolTip": "BANK\\JobApplications.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:55.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoanOperations.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\LoanOperations.cs",
+              "RelativeDocumentMoniker": "BANK\\LoanOperations.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\LoanOperations.cs [Design]",
+              "RelativeToolTip": "BANK\\LoanOperations.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:43.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Loans.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Loans.cs",
+              "RelativeDocumentMoniker": "BANK\\Loans.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Loans.cs [Design]",
+              "RelativeToolTip": "BANK\\Loans.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:37.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Login.cs",
+              "RelativeDocumentMoniker": "BANK\\Login.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Login.cs [Design]",
+              "RelativeToolTip": "BANK\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:31.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NewCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\NewCard.cs",
+              "RelativeDocumentMoniker": "BANK\\NewCard.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\NewCard.cs [Design]",
+              "RelativeToolTip": "BANK\\NewCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:26.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SelectFollowing.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\SelectFollowing.cs",
+              "RelativeDocumentMoniker": "BANK\\SelectFollowing.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\SelectFollowing.cs [Design]",
+              "RelativeToolTip": "BANK\\SelectFollowing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:24.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TransactionOperations.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\TransactionOperations.cs",
+              "RelativeDocumentMoniker": "BANK\\TransactionOperations.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\TransactionOperations.cs [Design]",
+              "RelativeToolTip": "BANK\\TransactionOperations.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:20.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Transactions.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Transactions.cs",
+              "RelativeDocumentMoniker": "BANK\\Transactions.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Transactions.cs [Design]",
+              "RelativeToolTip": "BANK\\Transactions.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:03:09.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ViewAccount.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewAccount.cs",
+              "RelativeDocumentMoniker": "BANK\\ViewAccount.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewAccount.cs [Design]",
+              "RelativeToolTip": "BANK\\ViewAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:02:58.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ViewCustomers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewCustomers.cs",
+              "RelativeDocumentMoniker": "BANK\\ViewCustomers.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewCustomers.cs [Design]",
+              "RelativeToolTip": "BANK\\ViewCustomers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:02:13.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "WelcomePage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\WelcomePage.cs",
+              "RelativeDocumentMoniker": "BANK\\WelcomePage.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\WelcomePage.cs [Design]",
+              "RelativeToolTip": "BANK\\WelcomePage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:02:06.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ViewEmployee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewEmployee.cs",
+              "RelativeDocumentMoniker": "BANK\\ViewEmployee.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewEmployee.cs [Design]",
+              "RelativeToolTip": "BANK\\ViewEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T07:01:44.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ViewApplications.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewApplications.cs",
+              "RelativeDocumentMoniker": "BANK\\ViewApplications.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewApplications.cs",
+              "RelativeToolTip": "BANK\\ViewApplications.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAxwD0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:57:44.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ApplyForJob.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyForJob.cs",
+              "RelativeDocumentMoniker": "BANK\\ApplyForJob.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyForJob.cs",
+              "RelativeToolTip": "BANK\\ApplyForJob.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAkwHAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:59:27.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ViewApplications.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewApplications.cs",
+              "RelativeDocumentMoniker": "BANK\\ViewApplications.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ViewApplications.cs [Design]",
+              "RelativeToolTip": "BANK\\ViewApplications.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:59:00.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE\\Desktop\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\GIGABYTE\\Desktop\\SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\GIGABYTE\\Desktop\\SQLQuery1.sql",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\GIGABYTE\\Desktop\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-02-03T06:59:57.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CustomerTransactions.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerTransactions.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerTransactions.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerTransactions.cs",
+              "RelativeToolTip": "BANK\\CustomerTransactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:52:12.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CustomerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerDashboard.cs",
+              "RelativeToolTip": "BANK\\CustomerDashboard.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwF8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T06:51:44.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CustomerLoans.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerLoans.cs",
+              "RelativeDocumentMoniker": "BANK\\CustomerLoans.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\CustomerLoans.cs",
+              "RelativeToolTip": "BANK\\CustomerLoans.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T02:41:30.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ApplyLoan.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyLoan.cs",
+              "RelativeDocumentMoniker": "BANK\\ApplyLoan.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\ApplyLoan.cs",
+              "RelativeToolTip": "BANK\\ApplyLoan.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAwOMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T01:00:05.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoanOperations.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\LoanOperations.cs",
+              "RelativeDocumentMoniker": "BANK\\LoanOperations.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\LoanOperations.cs",
+              "RelativeToolTip": "BANK\\LoanOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T00:54:41.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Accounts.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Accounts.cs",
+              "RelativeDocumentMoniker": "BANK\\Accounts.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Projects\\C# Project\\BANK (2)\\BANK\\BANK\\BANK\\Accounts.cs",
+              "RelativeToolTip": "BANK\\Accounts.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAwHoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T00:53:45.423Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
